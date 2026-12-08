@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-17T10:07:50.781Z",
+  "generated": "2026-12-08T08:32:36.184Z",
   "repository": {
     "name": "arckit-test-project-v1-m365"
   },
@@ -1519,6 +1519,78 @@
       "pack": "UK Finance Payments Overlay"
     },
     {
+      "path": "docs/guides/uk-food-allergens.md",
+      "title": "Food Safety: Allergen Information",
+      "category": "UK Food Safety Overlay",
+      "status": "community",
+      "section": "Overlay Packs",
+      "pack": "UK Food Safety Overlay"
+    },
+    {
+      "path": "docs/guides/uk-food-check.md",
+      "title": "Food Safety: Where Things Stand",
+      "category": "UK Food Safety Overlay",
+      "status": "community",
+      "section": "Overlay Packs",
+      "pack": "UK Food Safety Overlay"
+    },
+    {
+      "path": "docs/guides/uk-food-cleaning-schedule.md",
+      "title": "Food Safety: Cleaning Schedule",
+      "category": "UK Food Safety Overlay",
+      "status": "community",
+      "section": "Overlay Packs",
+      "pack": "UK Food Safety Overlay"
+    },
+    {
+      "path": "docs/guides/uk-food-own-methods.md",
+      "title": "Food Safety: Own Methods and Special Processes",
+      "category": "UK Food Safety Overlay",
+      "status": "community",
+      "section": "Overlay Packs",
+      "pack": "UK Food Safety Overlay"
+    },
+    {
+      "path": "docs/guides/uk-food-profile.md",
+      "title": "Food Safety: Business Profile",
+      "category": "UK Food Safety Overlay",
+      "status": "community",
+      "section": "Overlay Packs",
+      "pack": "UK Food Safety Overlay"
+    },
+    {
+      "path": "docs/guides/uk-food-record-sheets.md",
+      "title": "Food Safety: Diary and Record Sheets",
+      "category": "UK Food Safety Overlay",
+      "status": "community",
+      "section": "Overlay Packs",
+      "pack": "UK Food Safety Overlay"
+    },
+    {
+      "path": "docs/guides/uk-food-safe-methods.md",
+      "title": "Food Safety: Safe Methods",
+      "category": "UK Food Safety Overlay",
+      "status": "community",
+      "section": "Overlay Packs",
+      "pack": "UK Food Safety Overlay"
+    },
+    {
+      "path": "docs/guides/uk-food-sign-off.md",
+      "title": "Food Safety: Sign-off",
+      "category": "UK Food Safety Overlay",
+      "status": "community",
+      "section": "Overlay Packs",
+      "pack": "UK Food Safety Overlay"
+    },
+    {
+      "path": "docs/guides/uk-food-suppliers.md",
+      "title": "Food Safety: Suppliers and Contacts",
+      "category": "UK Food Safety Overlay",
+      "status": "community",
+      "section": "Overlay Packs",
+      "pack": "UK Food Safety Overlay"
+    },
+    {
       "path": "docs/guides/declaration.md",
       "title": "G-Cloud Supplier Declaration Guide",
       "category": "UK G-Cloud Supplier Overlay",
@@ -1905,6 +1977,8 @@
     "UAE Federal Overlay",
     "UK G-Cloud Supplier Overlay",
     "UK Finance Payments Overlay",
+    "UK Food Safety Overlay",
+    "UK Legacy IT Assessment Overlay",
     "UK NHS Clinical Safety Overlay",
     "USA Federal Civilian Overlay",
     "Community",
@@ -2103,6 +2177,18 @@
     "FSCTP": "Compliance",
     "NHSDTAC": "Compliance",
     "NHSMDR": "Compliance",
+    "FOODPROF": "Compliance",
+    "FOODXC": "Compliance",
+    "FOODCLN": "Compliance",
+    "FOODCHL": "Compliance",
+    "FOODCOOK": "Compliance",
+    "FOODMGT": "Compliance",
+    "FOODOWN": "Compliance",
+    "FOODCMP": "Compliance",
+    "FOODALG": "Compliance",
+    "FOODCS": "Compliance",
+    "FOODSUP": "Compliance",
+    "FOODREC": "Compliance",
     "MMOD": "Governance"
   },
   "projects": [
@@ -2221,7 +2307,7 @@
           "stale": true,
           "draft": false,
           "orphan": true,
-          "ageDays": 295
+          "ageDays": 316
         }
       },
       "ARC-001-EVAL-v1.0": {
@@ -2322,7 +2408,7 @@
           "stale": true,
           "draft": true,
           "orphan": false,
-          "ageDays": 295
+          "ageDays": 316
         }
       },
       "ARC-001-PRCO-v1.0": {
@@ -2405,7 +2491,7 @@
           "stale": true,
           "draft": true,
           "orphan": false,
-          "ageDays": 283
+          "ageDays": 304
         }
       },
       "ARC-001-REQ-v1.0": {
@@ -2494,7 +2580,7 @@
           "stale": true,
           "draft": true,
           "orphan": false,
-          "ageDays": 295
+          "ageDays": 316
         }
       },
       "ARC-001-SASS-v1.0": {
@@ -2559,7 +2645,7 @@
           "stale": true,
           "draft": true,
           "orphan": false,
-          "ageDays": 283
+          "ageDays": 304
         }
       },
       "ARC-001-SOW-v1.0": {
@@ -2722,7 +2808,7 @@
           "stale": true,
           "draft": true,
           "orphan": false,
-          "ageDays": 295
+          "ageDays": 316
         }
       },
       "ARC-001-STKE-v1.0": {
@@ -2760,7 +2846,7 @@
           "stale": true,
           "draft": true,
           "orphan": false,
-          "ageDays": 295
+          "ageDays": 316
         }
       },
       "ARC-001-TRAC-v1.0": {
@@ -2850,7 +2936,7 @@
           "stale": true,
           "draft": true,
           "orphan": false,
-          "ageDays": 295
+          "ageDays": 316
         }
       },
       "ARC-001-DIAG-001-v1.0": {
@@ -2984,7 +3070,7 @@
           "stale": true,
           "draft": true,
           "orphan": false,
-          "ageDays": 295
+          "ageDays": 316
         }
       },
       "ARC-001-DIAG-002-v1.0": {
@@ -3063,7 +3149,7 @@
           "stale": true,
           "draft": true,
           "orphan": false,
-          "ageDays": 295
+          "ageDays": 316
         }
       }
     },
@@ -3156,7 +3242,7 @@
     ]
   },
   "projectHealth": {
-    "baseline": "2026-11-17T10:07:50.781Z",
+    "baseline": "2026-12-08T08:32:36.185Z",
     "staleThresholdDays": 90,
     "essentialTypes": [
       {
